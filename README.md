@@ -15,3 +15,12 @@ Script names 01–04 below are proposed names for the final scripts. The include
 | 03_taxonomy.R | Novogene group phylum and genus tables and full genus-by-sample relative abundance table | Group profiles for Figure 4A, 4B, and Tables S7–S8. Select top 30 genera across 25 samples for Figure 4C and Table S9. Rank tests use replicate data. BH adjustment across 30 Kruskal–Wallis tests and separately across 120 Dunn contrasts. |
 | 04_pathways.R | PICRUSt2 sample-by-pathway export (pathways in rows), samples.csv | TMM normalization, edgeR quasi-likelihood comparisons against CTL and BH within each contrast. Selected comparisons form Table S10, and top10 significant predicted pathways (Figure 5). |
 
+## This repository contains the data, R scripts and statistical outputs supporting the manuscript:
+
+Evaluating the Short-term Effects of Nature-based Antifouling Compounds on the Health and Microbiota of the Pullet Carpet Shell Clam Venerupis corrugata
+
+Ana Sara Gomes1, Tiago Ribeiro1, Helena Barbosa1, Inês Basílio2, Andreia Cruz2, Marta Correia-da-Silva1,3, Sergio Fernández-Boo1, Joana R. Almeida1*
+
+1. CIIMAR/CIMAR LA, Interdisciplinary Centre of Marine and Environmental Research, University of Porto, Terminal de Cruzeiros do Porto de Leixões, 4450-208 Matosinhos, Portugal.
+2. Oceano Fresco, S.A. Porto da Nazaré, Portugal.
+3. Laboratory of Organic and Pharmaceutical Chemistry, Department of Chemical Sciences, Faculty of Pharmacy, University of Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal.
