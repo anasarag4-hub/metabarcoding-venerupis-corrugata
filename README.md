@@ -15,7 +15,7 @@ Script names 01–04 below are proposed names for the final scripts. The include
 | 03_taxonomy.R | Novogene group phylum and genus tables and full genus-by-sample relative abundance table | Group profiles for Figure 4A, 4B, and Tables S7–S8. Select top 30 genera across 25 samples for Figure 4C and Table S9. Rank tests use replicate data. BH adjustment across 30 Kruskal–Wallis tests and separately across 120 Dunn contrasts. |
 | 04_pathways.R | PICRUSt2 sample-by-pathway export (pathways in rows), samples.csv | TMM normalization, edgeR quasi-likelihood comparisons against CTL and BH within each contrast. Selected comparisons form Table S10, and top10 significant predicted pathways (Figure 5). |
 
-## This repository contains the data, R scripts and statistical outputs supporting the manuscript:
+## This repository contains the data, R scripts and statistical outputs supporting the manuscript (under revision):
 
 Evaluating the Short-term Effects of Nature-based Antifouling Compounds on the Health and Microbiota of the Pullet Carpet Shell Clam Venerupis corrugata
 
