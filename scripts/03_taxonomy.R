@@ -221,8 +221,6 @@ message("Excel file saved to: ", normalizePath(output_file))
 # Top 30 genera: selection and treatment-versus-control comparisons
 
 install.packages("writexl", repos = "https://cloud.r-project.org")
-writexl::write_xlsx(top30, output_file)
-normalizePath(output_file, mustWork = TRUE)
 
 # Define the input and output directories
 data_dir <- path.expand("")
